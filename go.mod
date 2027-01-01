@@ -1,6 +1,6 @@
 module github.com/mu-box/mist
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/deckarep/golang-set v0.0.0-20171013212420-1d4478f51bed
@@ -31,6 +31,6 @@ require (
 	github.com/spf13/pflag v1.0.1-0.20180220143236-ee5fd03fd6ac // indirect
 	github.com/stretchr/testify v1.7.1 // indirect
 	golang.org/x/sys v0.0.0-20220722155257-8c9f86f7a55f // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v2 v2.2.8 // indirect
 )
